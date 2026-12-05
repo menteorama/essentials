@@ -4,13 +4,13 @@
     "name": "Menteorama Studio"
   },
   "metadata": {
-    "description": "5 essential Claude Code skills: safety guardrails, root cause debugging, product idea stress-testing, code quality principles, and AI co-creation philosophy. Free from Menteorama Studio — the full Brain Kit has 43 skills."
+    "description": "6 essential Claude Code skills: safety guardrails, root cause debugging, product idea stress-testing, code principles, AI co-creation philosophy and skill routing. Free layer of Brain Kit® by Menteorama® (brainkit.menteorama.co)."
   },
   "plugins": [
     {
       "name": "menteorama-essentials",
       "source": "./",
-      "description": "5 essential Claude Code skills from Menteorama Studio"
+      "description": "6 essential Claude Code skills from Menteorama®"
     }
   ]
 }

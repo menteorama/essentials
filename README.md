@@ -2,7 +2,7 @@
 
 **6 free skills for Claude Code.** Safety guardrails, structured debugging, product stress-testing, skill optimization, code principles, and AI co-creation philosophy.
 
-Built by [Menteorama Studio](https://studio.menteorama.co) — an AI integration studio that ships with Claude Code every day.
+Built by [Menteorama®](https://studio.menteorama.co), an AI digital transformation consultancy from Mérida, Mexico, that ships with Claude Code every day.
 
 ## Install
 
@@ -72,30 +72,17 @@ We use 62 skills daily at Menteorama Studio. These are the six we couldn't work 
 
 ## Want More?
 
-These 6 skills are the free layer of the **[Menteorama Brain Kit](https://lab.menteorama.co)** — a complete Claude Code second brain with 62 skills across 9 categories:
+These 6 skills are the free layer of **[Brain Kit®](https://brainkit.menteorama.co)**: hire one AI, get the whole team. Brain Kit® is a semantic multi-model layer that gives your AI expert skills, persistent memory and your own rules, for Claude Code, Codex and Antigravity.
 
-| Category | Skills | Examples |
-|----------|--------|----------|
-| Marketing | 12 | SEO, content strategy, cold email, ad creative |
-| Design | 4 | Brand systems, UI/UX, logo generation, slides |
-| Strategy | 6 | Narrator (brand storytelling), pricing, launch |
-| Sales | 5 | Funnels, proposals, enablement, RevOps |
-| CRO | 7 | Signup flows, paywalls, popups, onboarding |
-| Research | 3 | Customer research, competitor analysis |
-| AI | 2 | AI-native SEO, token optimization |
-| Development | 7 | Frontend design, Figma bridge, web audits |
-| Methodology | 10 | Superpowers (agentic dev), Meta-Harness, GSD, retros |
-
-**Install the full Brain Kit:**
-```bash
-/bin/bash -c "$(curl -fsSL https://lab.menteorama.co/install.sh)"
-```
-
-One command. No prerequisites. Works on Mac and Linux. Bilingual (Spanish/English).
+→ [brainkit.menteorama.co](https://brainkit.menteorama.co)
 
 ## About
 
 Menteorama Studio builds AI-powered tools for entrepreneurs, creators, and operators who think with AI, not just use it. We're based in Mexico and serve the Spanish-speaking market — 650M people with almost zero Claude Code adoption. Yet.
+
+## Credits
+
+`/office-hours`, `/investigate` and `/careful` are adapted from [gstack](https://github.com/garrytan/gstack) by Garry Tan (MIT License). The `/optimize` routing approach is adapted from Meta-Harness (Stanford IRIS Lab, arXiv 2603.28052). See [NOTICE.md](NOTICE.md).
 
 ## License
 
