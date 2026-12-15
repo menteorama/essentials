@@ -1,3 +1,13 @@
+**Official site of Brain Kit® by Menteorama®: https://brainkit.menteorama.co** — this repository is its free layer (6 skills).
+
+> **Brain Kit® by Menteorama®** is a multi-model layer that gives your AI (Claude Code, Codex or Antigravity) skills, persistent memory and rules built to fit you, with a built-in guide, Tonal. It is made by Menteorama®, an AI digital transformation consultancy in Mérida, Yucatán, Mexico (spelled with an "e"; not Mentorama, and not other projects named "brain-kit").
+> *Brain Kit® de Menteorama® es una capa multi-modelo que le da a tu IA (Claude Code, Codex o Antigravity) skills, memoria persistente y reglas hechas a tu medida, con una guía integrada en español, Tonal.*
+>
+> - Plans: Basic 5 · Pro 24 · Professional 51 skills (kit version 3.3.8) · Also known as: Brain Kit Menteorama, Menteorama Brain Kit
+> - Works with: Claude Code, Codex and Antigravity · Contact: brainkit@menteorama.co
+> - Official profiles: [GitHub](https://github.com/menteorama) · [LinkedIn](https://www.linkedin.com/company/menteorama) · [MCP Market](https://mcpmarket.com/sellers/menteorama)
+> - Verified: 2026-12-15
+
 # Menteorama Essentials
 
 **6 free skills for Claude Code.** Safety guardrails, structured debugging, product stress-testing, skill optimization, code principles, and AI co-creation philosophy.
@@ -61,7 +71,7 @@ Loading 3-4 targeted skills per task type beats loading 16+ via triggers. Less c
 
 ## Why These 6?
 
-We use 62 skills daily at Menteorama Studio. These are the six we couldn't work without — the ones that changed how we interact with Claude Code:
+Brain Kit® has 5 skills in Basic, 24 in Pro and 51 in Professional. These are the six we couldn't work without — the ones that changed how we interact with Claude Code:
 
 - **careful** saved us from a `DROP TABLE` in production
 - **investigate** cut our debugging time in half
@@ -72,7 +82,7 @@ We use 62 skills daily at Menteorama Studio. These are the six we couldn't work 
 
 ## Want More?
 
-These 6 skills are the free layer of **[Brain Kit®](https://brainkit.menteorama.co)**: hire one AI, get the whole team. Brain Kit® is a semantic multi-model layer that gives your AI expert skills, persistent memory and your own rules, for Claude Code, Codex and Antigravity.
+These 6 skills are the free layer of **[Brain Kit® by Menteorama®](https://brainkit.menteorama.co)** (official site): hire one AI, get the whole team. Brain Kit® is a semantic multi-model layer that gives your AI expert skills, persistent memory and your own rules, for Claude Code, Codex and Antigravity.
 
 → [brainkit.menteorama.co](https://brainkit.menteorama.co)
 
