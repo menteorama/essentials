@@ -61,7 +61,7 @@ Loading 3-4 targeted skills per task type beats loading 16+ via triggers. Less c
 
 ## Why These 6?
 
-We use 62 skills daily at Menteorama Studio. These are the six we couldn't work without — the ones that changed how we interact with Claude Code:
+Brain Kit® Professional ships 94 skills. These are the six we couldn't work without — the ones that changed how we interact with Claude Code:
 
 - **careful** saved us from a `DROP TABLE` in production
 - **investigate** cut our debugging time in half
