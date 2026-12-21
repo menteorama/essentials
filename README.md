@@ -53,7 +53,7 @@ Turns Claude from an assistant into a peer. Challenge premises, strategic depth 
 
 ### `/optimize` — Skill Router & Context Optimizer
 
-Analyzes your installed skills, maps them to 7 task types (build, debug, deploy, audit, design, strategy, memory), and generates a CLAUDE.md routing rule. Based on Meta-Harness research: **targeted skill loading beats trigger-based activation by +51 points** in benchmarks.
+Analyzes your installed skills, maps them to 7 task types (build, debug, deploy, audit, design, strategy, memory), and generates a CLAUDE.md routing rule. The idea: load the right skills for the kind of task, instead of waiting for each one to trigger on its own.
 
 Loading 3-4 targeted skills per task type beats loading 16+ via triggers. Less context = better outcomes.
 
@@ -61,11 +61,11 @@ Loading 3-4 targeted skills per task type beats loading 16+ via triggers. Less c
 
 ## Why These 6?
 
-Brain Kit® Professional ships 94 skills. These are the six we couldn't work without — the ones that changed how we interact with Claude Code:
+Brain Kit® Professional includes 94 skills. These six are free, and they're the ones we use every day:
 
-- **careful** saved us from a `DROP TABLE` in production
-- **investigate** cut our debugging time in half
-- **office-hours** killed 3 ideas that would have wasted months
+- **careful** asks before anything destructive (a `DROP TABLE`, a force-push, a mass delete)
+- **investigate** finds the root cause before touching the code
+- **office-hours** stress-tests an idea before you spend months building it
 - **code** eliminated "it depends" from Claude's vocabulary
 - **core** turned Claude into a co-founder, not a code monkey
 - **optimize** proved we were loading too many skills — and fixed it
